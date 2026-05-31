@@ -1,0 +1,13 @@
+{
+  "name": "ai-health-backend",
+  "version": "1.0.0",
+  "description": "AI健康助手后端服务",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  }
+}

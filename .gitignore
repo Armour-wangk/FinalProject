@@ -1,0 +1,14 @@
+node_modules/
+package-lock.json
+data/
+*.log
+.DS_Store
+Thumbs.db
+.env
+*.swp
+*.swo
+*~
+.idea/
+repo/
+simple-backend/
+simple-frontend/

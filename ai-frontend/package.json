@@ -1,0 +1,12 @@
+{
+  "name": "ai-health-frontend",
+  "version": "1.0.0",
+  "description": "AI健康助手前端服务",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
